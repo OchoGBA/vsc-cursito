@@ -1,0 +1,14 @@
+/*Selección por elemento*/
+li {
+    color:red;
+}
+
+/*selección por clase*/
+.ingrediente_faltante {
+    color:blue;
+}
+
+/*selección por id*/
+#ingrediente_secreto {
+    color:aquamarine;
+}

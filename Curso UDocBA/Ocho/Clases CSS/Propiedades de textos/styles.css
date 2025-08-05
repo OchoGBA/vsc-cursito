@@ -1,0 +1,19 @@
+p {
+    color: red; /*Define el color de la fuente*/
+    font-family: sans-serif,'Franklin Gothic Medium'; /*para agregar fonts debemos separarlos por comas "," Si el nombre de la tipografia tiene más de una palabra debemos usar las comillas simples ej 'Franklin Gothic Medium'*/
+    font-size: 13px; /*Tamño de la letra puede ser px, rem, em*/
+    font-weight: 700; /*es el grosor de la tipografía va de 100 a 900*/
+    font-style: oblique; /*es la inclinación de la tipografía, por defecto normal*/
+    text-align: center; /*Alineación del texto dentro de su contenedor, por defecto es left*/
+    line-height: 1.4; /*define el tamaño de la linea en referencia al font-size*/
+    text-transform: capitalize; /*Sin importar cómo este escrito en el html puede predefinir el texto en mayusulas, minusculas, Capitalize, etc*/
+    word-wrap: break-word; /*corta la palabra cuando encuentra un salto de línea ej break-word, respeta las silabas*/
+}
+
+span {
+    text-decoration: line-through underline solid;/*subrayado(underline,overline,line-through) y lineas de subrayado, por defecto es none*/
+    letter-spacing: 5px;/*separación de cada caracter*/
+    text-shadow: 0 5px 9px blue; /*Sombrear texto*/
+    font-family: Montserrat; /*Aplico el nuevo font*/
+    font-weight: 100;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <form method="get">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required minlength="3">
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Escribe tu apellido">
+        <label for="descripcion">Descrición:</label>
+        <input type="text" id="descripcion" name="descripcion" value="Muy bueno">
+        <label for="color">Seleccione un color:</label>
+        <input type="color" id="color" name="color">
+        <label for="email">E-mail:</label>
+        <input type="email" required id="email" name="email">
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password">        
+        <label for="suscripcion">
+            <input type="checkbox" id="suscripcion" name="suscripcion">
+            Acepto recibir novedades
+        </label>
+        <label for="genero">
+            <input type="radio" id="genero" name="genero" value="masculino">
+            Masculino
+        </label>
+        <label for="genero2">
+            <input type="radio" id="genero2" name="genero" value="femenino">
+            Femenino
+        </label>
+        <label for="archivo">Sube un archivo:</label>
+        <input type="file" id="archivo" name="archivo">
+        <label for="fecha">Selecciona una fecha:</label>
+        <input type="date" id="fecha" name="fecha" value="2024-01-01">
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
