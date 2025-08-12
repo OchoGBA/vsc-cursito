@@ -1,0 +1,25 @@
+body {
+    background-color: #f80000;
+    margin: 0;
+}
+.box {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(transparent 80% ,#000a); /*En este caso el gradiente va de negro a transparente.*/
+    margin: 0;
+    border-radius: 5px;
+    margin: auto;    
+    margin-top: 20px;
+    border-top: 3px solid #900;
+}
+h1 {
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
+img {
+    width: 300px;
+
+}
