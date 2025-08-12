@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: red;
+    margin: 10px;
+}
+
+/*Content box estilo por default de los navegadores.*/
+.box-default {
+    box-sizing: content-box; /*seteo por defecto*/
+    padding: 30px; /*al width y height de la caja le suma 30px al relleno*/
+    border: 10px solid black; /*al width y height de la caja le suma 10px de borde, osea más al contorno*/
+} /*Al final toda la caja va a medir la caja va a medir casi 170px por 170px */
+
+/*Border box la caja se va a estirar en el padding y luego hasta el borde, osea que el padding y el border forman parte del tamaño total */
+.box-new {
+    box-sizing: border-box; /*Mantiene el witdh y el heiht de la caja*/
+    padding: 30px;
+    border: 10px solid black;
+}
