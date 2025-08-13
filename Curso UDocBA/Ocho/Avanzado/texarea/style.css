@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+
+}
+
+h2 {
+    text-align: center;
+    
+}
+form {
+    background: #ededed;
+    padding: 6px 20px;
+}
+
+.form_input {
+    padding: 6px 20px;
+}
+ input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 20px;
+    border: none;
+    border-left: 3px solid #777;
+}
