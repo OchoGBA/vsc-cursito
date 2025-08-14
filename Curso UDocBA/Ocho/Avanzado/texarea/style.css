@@ -1,25 +1,53 @@
 body {
     margin: 0;
     font-family: sans-serif;
-
+    color: #eee;
+    background-color: #222;
 }
 
 h2 {
     text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 1.3em;
+    padding: 10px;
     
 }
 form {
-    background: #ededed;
-    padding: 6px 20px;
+    background: transparent;
+    padding: 20px 0px;
+    max-width: 500px;/*mantiene fijo el ancho */
+    margin: auto; /*centra automaticamente el form*/
+    box-shadow: 0 0 55px #fff2;
+    margin-top: 50px;
+    border-radius: 8px;
+    font-size: 16px;
 }
 
 .form_input {
     padding: 6px 20px;
 }
- input {
+ input, textarea {
     width: 100%;
     box-sizing: border-box;
-    padding: 6px 20px;
+    padding: 6px 8px;
     border: none;
-    border-left: 3px solid #777;
+    border: 1px solid #777;
+    border-radius: 4px;
+    box-shadow: 0 0 15px #0001;
+    background: transparent;
+    color:#eee;
+
+}
+textarea {
+    /*resize: both; /*este atributo permite que redimensione el textarea tanto en el eje vertical y horizontal pero mantiene el area en la redimensión hecha por el usuario */
+    /*resize: horizontal; /*redimensional en el eje horizontal*/
+    /*resize: vertical; /*redimensiona en el eje vertical*/
+    min-width: 100%;
+    resize: vertical;
+    min-height: 130px;/*altura inicial o mínima del texarea */
+    max-height: 200px; /*Altura hasta la que se puede expandir el textarea antes de general scroll*/
+    font-family: sans-serif; /*text area viene con su propio font-family. debemos setarlo a mano si queremos que coincida con el font-family de nuestra web*/
 }

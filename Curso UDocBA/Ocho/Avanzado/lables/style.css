@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #ddd;
+    background-color: #222;
+}
+
+h2 {
+    text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 1.3em;
+    padding: 10px;
+    
+}
+form {
+    background: transparent;
+    padding: 20px 0px;
+    max-width: 500px;
+    margin: auto; 
+    margin-top: 50px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form_input {
+    padding: 6px 20px;
+}
+ input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    border: none;
+    border: 1px solid #777;
+    border-radius: 4px;
+    box-shadow: 0 0 15px #0001;
+    background: transparent;
+    color:#ddd;
+    /*margin-top: 5px; /*Ojo: debemos darle este espacio desde acá por que label no admite padding, ni margin*/
+}
+textarea {
+    min-width: 100%;
+    resize: vertical;
+    min-height: 130px;
+    max-height: 200px;
+    font-family: sans-serif;
+}
+
+label {
+    font-size: 0.9em;    
+    margin-top: 5px;/* OJO: el label no toma ni margin, ni padding por eso debemos darle esteespacio al input */
+    line-height: 2; /*Tmb se puede dar espaciado entre el label y el input de esta forma*/
+}
+/*a los checkbox se le da estilos por atributos pero esta es solo a modo de ejercicio*/
+.checkbox {
+    width: auto;
+    height: 10px;
+}

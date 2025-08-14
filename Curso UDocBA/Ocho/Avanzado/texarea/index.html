@@ -2,17 +2,29 @@
 <html lang="en">
 <head>
     <title>Document</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Formulario de contacto</h2>
     <form action="">
+            <h2>Formulario de contacto</h2>
         <div class="form_input">
             <input type="text" placeholder="Nombre completo">
         </div>
         <div class="form_input">
             <input type="email" placeholder="Ingrese dirección de e-mail">
+        </div>
+        <div class="form_input">
+            <textarea rows="5" placeholder="Deja tu mensaje"></textarea>
+        </div>
+        <div class="form_input">
+            <textarea type="area de texto" readonly 
+           maxlength="140" placeholder="Prueba de textarea">Atributo rows o cols delímita el alto y ancho por fila o por columna.
+Atributo readonly: el text area es de solo lectura.Se usa para mostrar info al usuario. pero este campo si es enviado
+Disable: desactiva el campo de texto, pero este campo no se enviara al formulario.
+Maxlengthlímita la cantidad de caracteres que se puede escribir.
+Para más info seguir investigando.
+            </textarea>
         </div>
     </form>
 </body>

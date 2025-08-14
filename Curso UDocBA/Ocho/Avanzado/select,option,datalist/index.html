@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+            <h2>Formulario de contacto</h2>
+        <div class="form_input">
+            <label for="nombre">Nombre completo:</label>
+            <input id="nombre" type="text" placeholder="Juan Perez">
+        </div>
+        <div class="form_input">
+            <label for="email">E-mail:</label>
+            <input id="email" type="email" placeholder="juan.perez@correo.com">
+        </div>
+    <!-- SELECT y OPTION -->    
+        <div class="form_input">
+            <label for="">Tipo de usuario
+                <select name="Type-of-user" id="">
+                <!--los value es interno, las buenas pactricas nos indican que lo escribamos en minuscula sin caracteres raros, ni espacios-->
+                <option value="user1">Seguidor</option><!---->
+                <option value="user2">Empresa</option>
+                <option value="user3">Otros</option>
+            </select>
+            </label>
+        </div>
+      <!-- Fin SELECT Y OPTION -->    
+
+
+    <!-- DATALIST Y OPTION-->    
+        <div class="form_input">
+            <label for="">Referente
+                <input list="referente" name="referente">
+                <datalist id="referente" name="Type-of-user" >
+                <!--los value es lo que se envia al servidor, lo que esta entre las etiquetas option es como una leyenda-->
+                <!--En la actualidad la etiqueta option ya no se cierra, pero por buenas practicas y por costumbre lo haremos-->
+                <option value="Soy 8">Dev en construcción</option> <!--En este caso nos aparecen ambas opciones en el desplegable -->
+                <option>Una empresa</option>  <!--en este caso solo nos aparece en el desplegable el texto"Una empresa"-->
+                <option value="Un amigo"></option>  <!--en este caso solo nos aparece en el desplegable el texto"Un amigo" pero está guardado como valor-->
+                <!--Importante: Mas allá que se visualice similar lo que se va a enviar en al servidor es el contenido de value-->
+            </select>
+            </label>
+        </div>
+      <!-- Fin DATALIST Y OPTION -->    
+
+        <div class="form_input">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="5" placeholder="Deja tu mensaje..."></textarea>
+        </div>
+        <div class="form_input">
+            <label>Terminos y condiciones
+            <textarea readonly disabled rows="1">Aceptas los terminos y condiciones?</textarea></label>
+        </div>
+        <div class="form_input">
+            <label for="casilla">Si, acepto<input class="checkbox" id="casilla" type="checkbox"></label>
+        </div>
+    </form>
+</body>
+</html>
